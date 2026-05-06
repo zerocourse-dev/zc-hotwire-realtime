@@ -1,0 +1,5 @@
+<%= form_with model: [room, message], id: "new_message_form" do |f| %>
+  <%= f.text_field :author, placeholder: "your name" %>
+  <%= f.text_field :body, placeholder: "say something" %>
+  <%= f.submit "Send" %>
+<% end %>

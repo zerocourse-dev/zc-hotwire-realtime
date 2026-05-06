@@ -1,0 +1,2 @@
+<%= turbo_stream.append "messages", @message %>
+<%= turbo_stream.replace "new_message_form", partial: "messages/form", locals: { room: @room, message: Message.new } %>
